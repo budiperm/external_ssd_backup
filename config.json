@@ -1,0 +1,38 @@
+{
+  "IsConfigured": false,
+  "SourcePaths": [
+    "C:\\Users\\permadi.budiman\\Documents"
+  ],
+  "Target": {
+    "DriveLetter": "X",
+    "VolumeLabel": "BACKUPSSD",
+    "BackupRoot": "Backups"
+  },
+  "Mirror": {
+    "FolderName": "Current",
+    "Threads": 16,
+    "Retries": 2,
+    "WaitSeconds": 5,
+    "ExcludeDirectories": [
+      "$RECYCLE.BIN",
+      "System Volume Information"
+    ],
+    "ExcludeFiles": []
+  },
+  "Archive": {
+    "Enabled": true,
+    "FolderName": "Archives",
+    "Format": "zip",
+    "Period": "daily",
+    "IntervalDays": 1,
+    "AnchorDate": "2026-05-21",
+    "WeeklyDay": "Monday",
+    "MonthlyDay": 1,
+    "RetentionCount": 3,
+    "CreateOncePerDay": true
+  },
+  "Logs": {
+    "FolderName": "Logs",
+    "RetentionDays": 30
+  }
+}
